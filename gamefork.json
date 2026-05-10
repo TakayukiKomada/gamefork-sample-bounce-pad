@@ -1,0 +1,7 @@
+{
+  "manifest_version": 1,
+  "entry": "index.html",
+  "format": "html",
+  "readme": "README.md",
+  "license_file": "LICENSE"
+}
